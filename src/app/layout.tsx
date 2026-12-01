@@ -8,14 +8,17 @@ import { Footer } from "@/components/layout/Footer";
 import { WhatsAppFab } from "@/components/layout/WhatsApp";
 import { MotionRoot } from "@/components/layout/MotionRoot";
 
+export const SEO_TITLE = "MAGIRA | Mutual Funds, Insurance & Loan Guidance in Tamil Nadu";
+export const SEO_DESCRIPTION =
+  "Explore mutual funds, insurance solutions, and loan guidance with MAGIRA. Your financial services partner across Tamil Nadu.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "MAGIRA | Mutual Funds, Insurance & Loan Guidance in Pollachi",
+    default: SEO_TITLE,
     template: "%s | MAGIRA",
   },
-  description:
-    "Explore mutual funds, insurance solutions, and loan guidance with MAGIRA. Your financial services partner in Pollachi, Coimbatore.",
+  description: SEO_DESCRIPTION,
   keywords: [
     "Mutual Fund Distributor in Pollachi",
     "Mutual Funds in Pollachi",
