@@ -8,7 +8,7 @@ export const metadata = pageMeta(
   "/privacy/",
 );
 
-const contact = `${site.phoneDisplay} (phone / WhatsApp), or by post to MAGIRA, ${site.address.lines.join(" ")}`;
+const contact = `${site.phoneDisplay} (phone), ${site.whatsappDisplay} (WhatsApp), or by post to MAGIRA, ${site.address.lines.join(" ")}`;
 
 const sections: LegalSection[] = [
   {

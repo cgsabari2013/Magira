@@ -59,10 +59,10 @@ export const faqs: { q: string; a: React.ReactNode; plain: string }[] = [
   },
   {
     q: "How can I contact MAGIRA?",
-    plain: "Call or WhatsApp +91 97406 68686, or visit 2/160 Raju Nagar, Chinnampalayam, Pollachi, Coimbatore – 642003.",
+    plain: "Call +91 97406 68686, WhatsApp +91 96880 75750, or visit 2/160 Raju Nagar, Chinnampalayam, Pollachi, Coimbatore – 642003.",
     a: (
       <>
-        Call or WhatsApp {site.phoneDisplay}, or visit us at 2/160 Raju Nagar, Chinnampalayam, Pollachi, Coimbatore –
+        Call {site.phoneDisplay}, WhatsApp {site.whatsappDisplay}, or visit us at 2/160 Raju Nagar, Chinnampalayam, Pollachi, Coimbatore –
         642003. All details are on the{" "}
         <Link href="/contact/" className="text-lime underline-offset-4 hover:underline">
           contact page

@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Contact MAGIRA — Pollachi, Coimbatore",
-  "Call or WhatsApp MAGIRA on +91 97406 68686, or visit 2/160 Raju Nagar, Chinnampalayam, Pollachi, Coimbatore – 642003.",
+  "Call MAGIRA on +91 97406 68686, WhatsApp +91 96880 75750, or visit 2/160 Raju Nagar, Chinnampalayam, Pollachi, Coimbatore – 642003.",
   "/contact/",
 );
 
@@ -47,7 +47,7 @@ export default function ContactPage() {
                   <WhatsAppIcon className="h-5 w-5" />
                 </IconBadge>
                 <p className="mt-7 text-sm text-muted">WhatsApp</p>
-                <p className="mt-1 text-xl font-semibold">{site.phoneDisplay}</p>
+                <p className="mt-1 text-xl font-semibold">{site.whatsappDisplay}</p>
                 <div className="mt-auto pt-6">
                   <Button href={whatsappLink()} external size="sm">
                     Chat on WhatsApp

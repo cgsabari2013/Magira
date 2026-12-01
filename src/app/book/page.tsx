@@ -1,4 +1,4 @@
-import { CalendarCheck, MessagesSquare, Phone, ShieldCheck } from "lucide-react";
+import { CalendarCheck, Mail, MessagesSquare, ShieldCheck } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
 import { BookingForm } from "@/components/forms/Forms";
 import { Reveal } from "@/components/ui/Motion";
@@ -47,13 +47,13 @@ export default function BookPage() {
             </ol>
             <div className="glass rounded-3xl p-6">
               <p className="font-semibold">Prefer to message directly?</p>
-              <p className="mt-1 text-[15px] text-muted">Book instantly on WhatsApp or give us a call.</p>
+              <p className="mt-1 text-[15px] text-muted">Book instantly on WhatsApp or send us an email.</p>
               <div className="mt-5 flex flex-col gap-3 sm:flex-row lg:flex-col xl:flex-row">
                 <Button href={whatsappLink(messages.booking)} external>
                   <WhatsAppIcon className="h-5 w-5" /> Book on WhatsApp
                 </Button>
-                <Button href={`tel:${site.phoneE164}`} variant="glass" external={false}>
-                  <Phone className="h-4 w-4" /> {site.phoneDisplay}
+                <Button href={`mailto:${site.email}`} variant="glass" ariaLabel={`Email MAGIRA at ${site.email}`}>
+                  <Mail className="h-4 w-4" /> {site.email}
                 </Button>
               </div>
             </div>

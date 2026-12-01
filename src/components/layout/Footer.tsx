@@ -30,7 +30,7 @@ export function Footer() {
               </li>
               <li>
                 <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 transition-colors hover:text-white">
-                  <WhatsAppIcon className="h-4 w-4 flex-none text-lime" /> WhatsApp {site.phoneDisplay}
+                  <WhatsAppIcon className="h-4 w-4 flex-none text-lime" /> WhatsApp {site.whatsappDisplay}
                 </a>
               </li>
               <li>

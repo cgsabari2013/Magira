@@ -12,7 +12,9 @@ export const site = {
 
   phoneDisplay: "+91 97406 68686",
   phoneE164: "+919740668686",
-  whatsappNumber: "919740668686",
+  whatsappDisplay: "+91 96880 75750",
+  whatsappNumber: "919688075750",
+  email: "magirawealth@gmail.com",
 
   address: {
     lines: ["2/160 Raju Nagar,", "Chinnampalayam,", "Pollachi,", "Coimbatore – 642003,", "Tamil Nadu, India."],

@@ -191,7 +191,7 @@ const sections: LegalSection[] = [
     title: "Contact Information",
     body: (
       <p>
-        For questions about these Terms, contact MAGIRA at {site.phoneDisplay} (phone / WhatsApp) or write to us at{" "}
+        For questions about these Terms, contact MAGIRA at {site.phoneDisplay} (phone), {site.whatsappDisplay} (WhatsApp) or write to us at{" "}
         {site.address.lines.join(" ")}
       </p>
     ),
