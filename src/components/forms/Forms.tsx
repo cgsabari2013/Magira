@@ -157,6 +157,14 @@ function focusFirstError(errors: FieldErrors, order: string[]) {
 }
 
 /* ───────── Booking ───────── */
+/** 30-minute consultation slots, 09:00 AM – 09:00 PM. */
+const timeSlots = Array.from({ length: 25 }, (_, i) => {
+  const mins = 9 * 60 + i * 30;
+  const h24 = Math.floor(mins / 60);
+  const h12 = h24 % 12 === 0 ? 12 : h24 % 12;
+  return `${String(h12).padStart(2, "0")}:${mins % 60 === 0 ? "00" : "30"} ${h24 < 12 ? "AM" : "PM"}`;
+});
+
 const emptyBooking: BookingData = { name: "", mobile: "", email: "", date: "", time: "", service: "", message: "", consent: false };
 const bookingOrder = ["name", "mobile", "email", "date", "time", "service", "message", "consent"];
 
@@ -244,11 +252,14 @@ export function BookingForm() {
       </Field>
       <Field id="time" label="Preferred time" required error={errors.time}>
         <select {...a11y("time", errors.time)} className="field" value={d.time} onChange={(e) => set("time", e.target.value)}>
-          <option value="">Select a time</option>
-          <option>Morning</option>
-          <option>Afternoon</option>
-          <option>Evening</option>
-          <option>Any time</option>
+          <option value="" disabled>
+            Select your preferred time
+          </option>
+          {timeSlots.map((t) => (
+            <option key={t} value={t}>
+              {t}
+            </option>
+          ))}
         </select>
       </Field>
       <fieldset className="sm:col-span-2">
