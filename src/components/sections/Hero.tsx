@@ -56,9 +56,12 @@ export function Hero() {
             </span>
             <span className="block">
               {line2.map((w, i) => (
-                <span key={i} className="inline-block overflow-hidden pb-[0.16em] -mb-[0.1em] align-bottom">
+                // Gradient text (background-clip: text) only paints inside the span's box, so the
+                // inner span gets bottom padding to cover descenders (the "g" in "Designed");
+                // the negative margin keeps the original line spacing.
+                <span key={i} className="-mb-[0.2em] inline-block overflow-hidden align-bottom">
                   <motion.span
-                    className={`inline-block ${i === line2.length - 1 ? "text-green" : "text-fade"}`}
+                    className={`inline-block pb-[0.2em] ${i === line2.length - 1 ? "text-green" : "text-fade"}`}
                     initial={{ y: "110%" }}
                     animate={done ? { y: "0%" } : undefined}
                     transition={{ delay: 0.4 + i * 0.08, duration: 1, ease }}
