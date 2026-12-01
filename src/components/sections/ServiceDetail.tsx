@@ -57,9 +57,11 @@ export function ServiceDetail({ service }: { service: Service }) {
         <Button href="/book/" size="lg">
           {service.cta} <ArrowRight className="h-4 w-4" />
         </Button>
-        <Button href={service.key === "loans" ? "/calculators/#emi" : "/calculators/#sip"} variant="glass" size="lg">
-          {service.key === "loans" ? "EMI Calculator" : service.key === "insurance" ? "Plan with Calculators" : "SIP Calculator"}
-        </Button>
+        {service.key !== "insurance" && (
+          <Button href={service.key === "loans" ? "/calculators/#emi" : "/calculators/#sip"} variant="glass" size="lg">
+            {service.key === "loans" ? "EMI Calculator" : "SIP Calculator"}
+          </Button>
+        )}
       </PageHero>
 
       <section className="section pt-8">
