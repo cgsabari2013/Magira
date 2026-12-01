@@ -1,4 +1,4 @@
-import { Phone, MapPin, Clock3 } from "lucide-react";
+import { Mail, MapPin, Clock3 } from "lucide-react";
 import { ContactForm } from "@/components/forms/Forms";
 import { SectionHeading } from "@/components/ui/Bits";
 import { Reveal } from "@/components/ui/Motion";
@@ -21,13 +21,16 @@ export function EnquirySection() {
             intro="Tell us what you'd like to know about mutual funds, insurance or loans. We'll get back to you on your mobile number."
           />
           <Reveal delay={0.2} className="mt-10 space-y-4">
-            <a href={`tel:${site.phoneE164}`} className="panel flex items-center gap-4 rounded-2xl p-4 transition hover:border-white/15">
+            <a href={`mailto:${site.email}`} className="panel flex items-center gap-4 rounded-2xl p-4 transition hover:border-white/15">
               <span className="flex h-11 w-11 flex-none items-center justify-center rounded-xl bg-brand/15 text-lime">
-                <Phone className="h-5 w-5" />
+                <Mail className="h-5 w-5" />
               </span>
-              <span>
-                <span className="block text-sm text-muted">Call us</span>
-                <span className="font-semibold">{site.phoneDisplay}</span>
+              <span className="min-w-0">
+                <span className="block text-sm text-muted">Email us</span>
+                <span className="font-semibold [overflow-wrap:anywhere]">
+                  {site.email.split("@")[0]}@<wbr />
+                  {site.email.split("@")[1]}
+                </span>
               </span>
             </a>
             <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="panel flex items-center gap-4 rounded-2xl p-4 transition hover:border-white/15">
