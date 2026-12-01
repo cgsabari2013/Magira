@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MapPin, Phone } from "lucide-react";
+import { Mail, MapPin } from "lucide-react";
 import { calculatorLinks, nav, serviceLinks, site, whatsappLink, mapsLink, disclaimers } from "@/config/site";
 import { WhatsAppIcon } from "./WhatsApp";
 
@@ -24,8 +24,12 @@ export function Footer() {
             <h3 className="text-sm font-semibold text-white">Contact</h3>
             <ul className="mt-5 space-y-4 text-[15px] text-muted">
               <li>
-                <a href={`tel:${site.phoneE164}`} className="flex items-center gap-3 transition-colors hover:text-white">
-                  <Phone className="h-4 w-4 flex-none text-lime" /> {site.phoneDisplay}
+                <a href={`mailto:${site.email}`} className="flex items-center gap-3 transition-colors hover:text-white">
+                  <Mail className="h-4 w-4 flex-none text-lime" />
+                  <span className="min-w-0 [overflow-wrap:anywhere]">
+                    {site.email.split("@")[0]}@<wbr />
+                    {site.email.split("@")[1]}
+                  </span>
                 </a>
               </li>
               <li>
