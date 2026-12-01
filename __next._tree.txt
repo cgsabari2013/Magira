@@ -1,4 +1,4 @@
 :HL["/_next/static/chunks/43vgedjkd6bbi.css","style"]
 :HC["/",""]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"loYmEipPK74ViyE7BfP-y","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"b-i2KlgbZg1ZvmrkYst9Q","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
