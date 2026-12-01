@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta(
   "Contact MAGIRA — Pollachi, Coimbatore",
-  "Call MAGIRA on +91 97406 68686, WhatsApp +91 96880 75750, or visit 2/160 Raju Nagar, Chinnampalayam, Pollachi, Coimbatore – 642003.",
+  "Email MAGIRA at magirawealth@gmail.com, WhatsApp +91 96880 75750, or visit 2/160 Raju Nagar, Chinnampalayam, Pollachi, Coimbatore – 642003.",
   "/contact/",
 );
 
@@ -20,7 +20,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Let's Connect."
-        description="Questions about investments, insurance or loans? Call, message on WhatsApp, or visit us in Pollachi."
+        description="Questions about investments, insurance or loans? Email, message on WhatsApp, or visit us in Pollachi."
         crumbs={[{ label: "Contact" }]}
       />
 

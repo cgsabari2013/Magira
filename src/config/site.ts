@@ -10,8 +10,6 @@ export const site = {
     "MAGIRA brings mutual funds, insurance, and loan guidance together to help individuals and families make informed financial decisions.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://magirawealth.in",
 
-  phoneDisplay: "+91 97406 68686",
-  phoneE164: "+919740668686",
   whatsappDisplay: "+91 96880 75750",
   whatsappNumber: "919688075750",
   email: "magirawealth@gmail.com",

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
-import { Menu, X, ArrowUpRight, Phone } from "lucide-react";
+import { Menu, X, ArrowUpRight, Mail } from "lucide-react";
 import { useEffect, useState } from "react";
 import { nav, serviceLinks, site } from "@/config/site";
 import { Button } from "@/components/ui/Button";
@@ -137,8 +137,8 @@ export function Navbar() {
               <Button href="/book/" className="w-full" size="lg">
                 Book a Consultation
               </Button>
-              <a href={`tel:${site.phoneE164}`} className="flex min-h-[48px] items-center justify-center gap-2 text-sm text-muted">
-                <Phone className="h-4 w-4" /> {site.phoneDisplay}
+              <a href={`mailto:${site.email}`} className="flex min-h-[48px] items-center justify-center gap-2 text-sm text-muted">
+                <Mail className="h-4 w-4" /> {site.email}
               </a>
             </div>
           </motion.div>

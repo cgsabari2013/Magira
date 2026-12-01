@@ -40,14 +40,14 @@ export const faqs: { q: string; a: React.ReactNode; plain: string }[] = [
   },
   {
     q: "How can I book a consultation?",
-    plain: "Use the Book a 1-to-1 Session page, message on WhatsApp, or call +91 97406 68686.",
+    plain: "Use the Book a 1-to-1 Session page, message on WhatsApp, or email magirawealth@gmail.com.",
     a: (
       <>
         Use the{" "}
         <Link href="/book/" className="text-lime underline-offset-4 hover:underline">
           Book a 1-to-1 Session
         </Link>{" "}
-        page, message us on WhatsApp, or call {site.phoneDisplay}. Share your preferred date and time and we will get back
+        page, message us on WhatsApp, or email <a href={`mailto:${site.email}`} className="text-lime underline-offset-4 hover:underline">{site.email}</a>. Share your preferred date and time and we will get back
         to you to confirm.
       </>
     ),
@@ -59,10 +59,10 @@ export const faqs: { q: string; a: React.ReactNode; plain: string }[] = [
   },
   {
     q: "How can I contact MAGIRA?",
-    plain: "Call +91 97406 68686, WhatsApp +91 96880 75750, or visit 2/160 Raju Nagar, Chinnampalayam, Pollachi, Coimbatore – 642003.",
+    plain: "Email magirawealth@gmail.com, WhatsApp +91 96880 75750, or visit 2/160 Raju Nagar, Chinnampalayam, Pollachi, Coimbatore – 642003.",
     a: (
       <>
-        Call {site.phoneDisplay}, WhatsApp {site.whatsappDisplay}, or visit us at 2/160 Raju Nagar, Chinnampalayam, Pollachi, Coimbatore –
+        Email <a href={`mailto:${site.email}`} className="text-lime underline-offset-4 hover:underline">{site.email}</a>, WhatsApp {site.whatsappDisplay}, or visit us at 2/160 Raju Nagar, Chinnampalayam, Pollachi, Coimbatore –
         642003. All details are on the{" "}
         <Link href="/contact/" className="text-lime underline-offset-4 hover:underline">
           contact page
