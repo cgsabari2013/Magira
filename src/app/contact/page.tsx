@@ -1,4 +1,4 @@
-import { MapPin, Phone, Navigation } from "lucide-react";
+import { Mail, MapPin, Navigation } from "lucide-react";
 import { PageHero } from "@/components/layout/PageHero";
 import { ContactForm } from "@/components/forms/Forms";
 import { GlowCard, Reveal, Stagger, StaggerItem } from "@/components/ui/Motion";
@@ -30,13 +30,19 @@ export default function ContactPage() {
             <StaggerItem>
               <GlowCard className="group flex h-full flex-col p-7">
                 <IconBadge>
-                  <Phone className="h-5 w-5" />
+                  <Mail className="h-5 w-5" />
                 </IconBadge>
-                <p className="mt-7 text-sm text-muted">Phone</p>
-                <p className="mt-1 text-xl font-semibold">{site.phoneDisplay}</p>
+                <p className="mt-7 text-sm text-muted">Email</p>
+                <p className="mt-1 text-xl font-semibold [overflow-wrap:anywhere]">
+                  <a href={`mailto:${site.email}`} className="transition-colors hover:text-lime">
+                    {/* allow a clean line break after "@" on narrow cards */}
+                    {site.email.split("@")[0]}@<wbr />
+                    {site.email.split("@")[1]}
+                  </a>
+                </p>
                 <div className="mt-auto pt-6">
-                  <Button href={`tel:${site.phoneE164}`} size="sm">
-                    Call now
+                  <Button href={`mailto:${site.email}`} size="sm" ariaLabel={`Send email to ${site.email}`}>
+                    Send Email
                   </Button>
                 </div>
               </GlowCard>
